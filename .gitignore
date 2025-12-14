@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Environment
+.env
+
+# Database
+*.db
+
+# Old auth files
+user.txt
+users.txt
